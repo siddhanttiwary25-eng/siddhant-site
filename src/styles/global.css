@@ -43,6 +43,7 @@ img { max-width: 100%; }
 .hm-row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px; align-items: start; }
 .hm-btn { display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; }
 .hm-cap { margin-bottom: 8px; max-width: 100%; font-size: 9.5px; font-style: italic; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 900px) { .hm-cap { white-space: normal; overflow: visible; line-height: 1.25; min-height: 2.5em; } }
 .hm-btn .watch { display: block; transition: transform .45s var(--ease); transform-origin: center bottom; }
 .hm-btn img { display: block; width: 100%; max-width: 190px; height: 180px; object-fit: contain; object-position: center bottom; }
 .hm-label { margin-top: 16px; padding-top: 12px; border-top: 1.5px solid var(--ink); width: 100%; font-size: clamp(22px, 2.1vw, 30px); line-height: 1.05; text-wrap: balance; }
@@ -164,19 +165,24 @@ img { max-width: 100%; }
 @media (max-width: 900px) {
   .section { grid-template-columns: 1fr; padding: 32px 16px 0; }
   .section .content { order: 0; }
-  .section .heads, .section.mirror .heads { order: 1; margin: 48px auto 0; }   /* phones: writing first, monkeys after */
-  .heads { min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; align-items: end; }
+  /* Phones: the writing comes first. The hero monkey sits small beside the title, like a margin
+     illustration, and three more close the page as one neat strip (the rest are hidden). */
+  .section { position: relative; }
+  .heads { position: static; }
+  .spread .head .cap-line { display: none; }   /* phones: plate number and name only */
+  .section .heads, .section.mirror .heads { order: 1; margin: 56px 0 0; max-width: none; }
+  .heads { min-height: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 14px; align-items: end; }
   .spread .head, .mirror .spread .head { position: static; width: auto; height: auto; display: flex; }
-  .spread .head .cap, .mirror .spread .head .cap { position: static; }
-  .spread .head img { height: auto; }
-  .spread .head:nth-child(n+6) { display: none; }   /* phones: hero + four, so the writing starts soon */
-  .spread .hero { grid-column: 1 / -1; width: 70%; }
-  .spread .head:nth-child(odd):not(.hero) { margin-top: 32px; }
-  .spread .head img { max-height: 130px; }
-  .spread .hero img { max-height: 260px; }
+  .spread .head .cap, .mirror .spread .head .cap { position: static; text-align: left; margin-left: 0; font-size: 9px; }
+  .spread .head img { height: auto; max-height: 104px; }
   .mirror .spread .head img { object-position: left bottom; }
-  .mirror .spread .head .cap { text-align: left; margin-left: 0; }
-  .content h1, .content h1.long, .post h1 { font-size: 56px; }
+  .spread .head:nth-child(n+5) { display: none; }
+  .spread .hero, .mirror .spread .hero { position: absolute; top: 78px; right: 16px; left: auto; width: 108px; }
+  .spread .hero .cap { display: none; }
+  .spread .hero img { max-height: 132px; object-position: right top; }
+  .section .content h1, .section .content .intro { max-width: calc(100% - 120px); }
+  .content h1, .content h1.long { font-size: 56px; }
+  .section .post h1 { font-size: 40px; line-height: 1.02; }   /* long essay titles stay to 3–4 lines */
   .cards { grid-template-columns: 1fr; }
   .hm { padding: 24px 16px; gap: 40px; }
   .hm-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 14px; }

@@ -12,6 +12,6 @@ const { src, class: cls, lazy = false, style } = Astro.props;
 const info = headInfo(src);
 ---
 <figure class:list={['head', cls]} style={style}>
-  {info && <figcaption class="cap"><span class="pl">Pl. {info.plate}</span> <b>{info.who}.</b> {info.caption}</figcaption>}
+  {info && <figcaption class="cap"><span class="pl">Pl. {info.plate}</span> <b>{info.who}.</b> <span class="cap-line">{info.caption}</span></figcaption>}
   <img src={src} alt="" loading={lazy ? 'lazy' : undefined} />
 </figure>

@@ -50,4 +50,4 @@ Built with Astro (static site). Live at https://siddhanttiwary.com (also www. an
 - `/contact`: name, email and message fields; Send opens the visitor's email app addressed to `site.email` (siddhanttiwary25@gmail.com). No form service yet.
 - Every head on a section page has a small caption printed above it (bold uppercase name + one line, from `credits.ts`).
 - Drop cap on the first paragraph of essays (idea posts, first idea on /ideas) only.
-- Phone: the home spread stacks (standfirst, then the five monkeys in a staggered two-column grid, then the Creative monkey); section pages show the writing first and the scatter below it, with five pictures (hero + four small, the rest hidden).
+- Phone: the home spread stacks (standfirst, then the six monkeys in a three-column grid, captions allowed to wrap). Section pages and posts show the writing first; the hero monkey sits small (~108px) at the top right beside the title, and three more close the page as one strip with plate number + name only (the rest hidden). Essay titles are 40px on phones.
