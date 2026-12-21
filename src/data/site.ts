@@ -16,7 +16,9 @@ export const site = {
 
 // The "Lately" sentence on the home page. Each { text, href } part becomes an underlined link.
 export const lately: (string | { text: string; href: string })[] = [
-  'Lately I’ve been thinking about information structures. I’ve just finished reading ',
+  'I’m in San Francisco, trying to have ',
+  { text: 'lunch with every life I didn’t pick', href: '/ideas/lunch-with-every-life-i-didnt-pick' },
+  '. I’ve been thinking about information structures, I’ve just finished reading ',
   { text: 'East of Eden', href: '/articles#east-of-eden' },
   ', I keep wondering ',
   { text: 'why my first DJ set was a flop', href: '/ideas/why-my-first-dj-set-flopped' },
