@@ -17,8 +17,19 @@ The reference is `src/content/ideas/why-my-first-dj-set-flopped.md`. Read it bef
 - Can call back to earlier posts when it fits naturally (e.g. the DJ set).
 
 ## Grammar and rhythm
-- Mostly long, flowing sentences with commas and lists of three, broken up now and then by a short punchy one ("I just ask.", "How wrong we were.").
-- Curly quotes and apostrophes (’ “ ”). No em dashes: use colons, commas and brackets rather than em dashes.
+- Long, flowing sentences joined with "and", "so", "because" and commas, the way someone talks when telling a story. No short punchy sentences for effect (no "I just ask.", "It’s simple.", "Here’s the thing.").
+- Curly quotes and apostrophes (’ “ ”). No em dashes, and go easy on colons: join ideas with commas and "and" instead.
+
+## It must read like he wrote it, not an AI
+Avoid these habits, which make writing sound machine-made:
+- Short dramatic sentences or fragments for rhythm ("The plan is simple, maybe too simple.", "That’s the point.").
+- Colons that set up a reveal or a list ("has a name for this: …", "tells me three things: …").
+- Tidy lists of three used as a flourish, and doubled intensifiers ("never, ever", "very, very").
+- "Not X, but Y" and "It’s not about X, it’s about Y" constructions.
+- Stock framings: "Here’s the thing", "If X taught me anything", "What I’m really looking for is", "at the end of the day", "the truth is", "Her point is that".
+- Over-polished or quotable closing lines, and words like "delve", "navigate", "journey", "tapestry", "testament", "resonate", "profound".
+- Explaining the moral at the end. Let the story land on its own.
+Casual, slightly loose phrasing is good ("basically", "a little too personal", "about as well as you’d expect").
 - American spelling to match existing posts ("agonizing", "favorite").
 - Paragraphs of 3–6 sentences; about 4–6 paragraphs, roughly 350–500 words.
 
