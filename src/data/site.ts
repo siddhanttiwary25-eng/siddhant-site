@@ -23,7 +23,7 @@ export const lately: (string | { text: string; href: string })[] = [
   ', I keep wondering ',
   { text: 'why my first DJ set was a flop', href: '/ideas/why-my-first-dj-set-flopped' },
   ', and I’m trying to understand information structures and ',
-  'what it truly means to build in the age of AI',
+  { text: 'how I lost 22 million imaginary points to a robot', href: '/ideas/how-i-lost-22-million-points-to-a-robot' },
   '.',
 ];
 
