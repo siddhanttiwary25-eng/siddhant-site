@@ -39,8 +39,10 @@ export const work = [
     ] },
 ];
 
-export const creative = [
-  { meta: 'App · Work in progress', title: 'Set', summary: 'Rewind any DJ set or concert, keep the moments that hit hardest, and share them. It’s still a work in progress, so I’d really appreciate your feedback.', preview: '/projects/set.webp' as string | null, href: 'https://set-app-blush.vercel.app' as string | null, credit: null as string | null },
+// `video` (optional) plays inside the plate frame, with `preview` as its still.
+export const creative: { id?: string; meta: string; title: string; summary: string; preview: string | null; video?: string; href: string | null; credit: string | null }[] = [
+  { meta: 'App · Work in progress', title: 'Set', summary: 'Rewind any DJ set or concert, keep the moments that hit hardest, and share them. It’s still a work in progress, so I’d really appreciate your feedback.', preview: '/projects/set.webp', href: 'https://set-app-blush.vercel.app', credit: null },
+  { id: 'strategy-league', meta: 'Film · Work in progress', title: 'Strategy League', summary: 'A league where trading strategies compete under locked rules, a neutral referee keeps score, and people take sides with play points. This is a short silent film about how it works. The app screens in it use sample prices, so the returns aren’t real results.', preview: '/projects/strategy-league.webp', video: '/projects/strategy-league.mp4', href: null, credit: null },
   { meta: 'Community', title: 'Foghorn', summary: 'An invite-only place for people who care about music.', preview: '/projects/foghorn.webp', href: null, credit: null },
   { meta: 'Video series', title: 'Can I get an extension?', summary: 'A short interview series in which a UT Austin student sits down with professors to talk about the research they actually do, mixing genuine curiosity with the occasional unserious question.', preview: '/projects/extension.webp', href: null, credit: 'Photo: Guðsþegn, CC BY-SA 3.0, via Wikimedia Commons' },
   { meta: 'Research', title: 'Ground Truth', summary: 'A village-by-village record of what actually worked in rural India, with an API so anyone can build on the data.', preview: '/projects/ground-truth.webp', href: null, credit: 'Photo: Vraj Acharya / WELL Labs, CC BY-SA 4.0, via Wikimedia Commons' },

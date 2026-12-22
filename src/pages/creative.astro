@@ -15,8 +15,12 @@ import { creative, experiments } from '../data/pages';
     {creative.map((c) => {
       const Tag = c.href ? 'a' : 'article';
       return (
-        <Tag class="card" {...(c.href ? { href: c.href, target: '_blank', rel: 'noopener' } : {})}>
-          {c.preview ? (
+        <Tag class="card" id={c.id} {...(c.href ? { href: c.href, target: '_blank', rel: 'noopener' } : {})}>
+          {c.video ? (
+            <video class="preview inset" controls playsinline preload="none" poster={c.preview ?? undefined} aria-label={`${c.title}, a short silent film`}>
+              <source src={c.video} type="video/mp4" />
+            </video>
+          ) : c.preview ? (
             <img class="preview inset" src={c.preview} alt={`Preview of ${c.title}`} loading="lazy" />
           ) : (
             <span class="preview" aria-hidden="true"><span class="preview-label">Plate to come</span></span>
@@ -26,6 +30,7 @@ import { creative, experiments } from '../data/pages';
           <h2 class="item-title" style="margin:4px 0 0">{c.title}</h2>
           <p class="item-sum" style="margin:5px 0 0">{c.summary}</p>
           {c.href && <span class="open-link">Open {c.title} ↗</span>}
+          {c.video && <a class="open-link" href={c.video} target="_blank" rel="noopener">Watch full size ↗</a>}
         </Tag>
       );
     })}
