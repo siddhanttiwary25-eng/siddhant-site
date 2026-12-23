@@ -35,6 +35,8 @@ const { title = site.name, description = site.description } = Astro.props;
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
     />
+    {/* Vercel Web Analytics: anonymous visit counts, no cookies. Only on the built site, not in the local preview. */}
+    {import.meta.env.PROD && <script is:inline defer src="/_vercel/insights/script.js"></script>}
   </head>
   <body>
     <slot />
