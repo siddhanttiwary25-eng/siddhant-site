@@ -14,6 +14,9 @@ export const site = {
   maskNote: 'The monkeys are cut out of hand-coloured plates in old natural-history books, 1774 to 1913.',
 };
 
+// "Where I am right now" on the About page. Update it when you move; set it to null to hide the section.
+export const whereabouts: { place: string; until: string } | null = { place: 'San Francisco', until: 'January 8th' };
+
 // The "Lately" sentence on the home page. Each { text, href } part becomes an underlined link.
 export const lately: (string | { text: string; href: string })[] = [
   'I’m in San Francisco, trying to have ',

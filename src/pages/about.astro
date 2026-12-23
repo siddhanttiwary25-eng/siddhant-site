@@ -1,6 +1,6 @@
 ---
 import Section from '../layouts/Section.astro';
-import { h, site } from '../data/site';
+import { h, site, whereabouts } from '../data/site';
 ---
 <Section
   description="About Siddhant Tiwary: finance and economics at UT Austin, what he builds, and what he does for fun."
@@ -15,6 +15,14 @@ import { h, site } from '../data/site';
     <p>Away from all that, my current obsessions are chess and EDM. <a href="/contact">Reach out</a> if you want to talk about either, help on one of my projects, share an interesting opportunity or some research, or really anything else.</p>
     <p>I hope this site ends up as more than a resume: a record of what I’m thinking, what I’m feeling, and how I work things out along the way.</p>
   </div>
+  {whereabouts && (
+    <>
+      <h2 class="subhead" style="margin-top:36px">Where I am right now</h2>
+      <div class="bio" style="margin-top:14px">
+        <p>I’m in {whereabouts.place} till {whereabouts.until}, and I’d love to meet in person as well, so if you’re around, <a href="/contact">send me a note</a> and we’ll find a time.</p>
+      </div>
+    </>
+  )}
   <ul class="list" style="margin-top:34px">
     {site.links.map((l) => (
       <li><a class="out" href={l.href}><span>{l.label}</span><span>↗</span></a></li>
